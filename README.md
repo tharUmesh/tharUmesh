@@ -192,6 +192,13 @@ A snapshot of my coding activity, repository statistics, and language distributi
 
 ## 🏆 Achievements & Development
 
+- 🥈 **AgenTrix'26 — 2nd Runner-Up | Team AlphaZero**
+  - Secured 2nd Runner-Up in a competition organized by the [Computer Engineering Society, University of Ruhuna](https://www.linkedin.com/company/comes-uor/).
+
+- 🏅 **Tech Triathlon 2026 — 4th Place | Team AlphaZero**
+  - Reached the Grand Final and secured **4th place**.
+  - Developed [Waypoint](https://github.com/tharUmesh/AlphaZero_Waypoint), a multi-role delivery planning and operations platform.
+
 - 🥇 **IEEE Xtreme 18.0 — Team Unicorn**
   - University Rank: **1**
   - Sri Lanka Rank: **10**
