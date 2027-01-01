@@ -107,9 +107,9 @@ Distributed transaction analysis using Hadoop Streaming and Python MapReduce to 
 
 | Project | Description |
 |---|---|
-| 🚚 [Waypoint](https://github.com/tharUmesh/AlphaZero_Waypoint) | Multi-role delivery planning and operations system with a planning engine, backend APIs, and database constraints. |
-| 🔐 [TenderSeal](https://github.com/tharUmesh/tenderseal) | Blockchain-based public procurement prototype featuring sealed-bid commitments, technical evaluation, appeals, and smart-contract security testing. |
-| ☁️ [FinLink](https://github.com/tharUmesh/finlink-cloud-native) | Cloud-native digital payments and micro-lending architecture with event-driven services and fraud detection. |
+| 🚚&nbsp;[Waypoint](https://github.com/tharUmesh/AlphaZero_Waypoint) | Multi-role delivery planning and operations system with a planning engine, backend APIs, and database constraints. |
+| 🔐&nbsp;[TenderSeal](https://github.com/tharUmesh/tenderseal) | Blockchain-based public procurement prototype featuring sealed-bid commitments, technical evaluation, appeals, and smart-contract security testing. |
+| ☁️&nbsp;[FinLink](https://github.com/tharUmesh/finlink-cloud-native) | Cloud-native digital payments and micro-lending architecture with event-driven services and fraud detection. |
 
 ---
 
