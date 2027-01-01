@@ -162,9 +162,9 @@ A snapshot of my coding activity, repository statistics, and language distributi
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=tharumesh&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub statistics"/>
+<img width="49%" src="./profile/stats.svg" alt="GitHub statistics"/>
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=tharumesh&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Most used languages"/>
+<img width="49%" src="./profile/top-langs.svg" alt="Most used languages"/>
 
 <br/>
 
